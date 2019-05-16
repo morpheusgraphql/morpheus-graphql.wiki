@@ -1,8 +1,4 @@
-type instance KIND Character = UNION
-
-
-
-### Enums
+### GraphQL Union Type
 
 You can use Union Types as GrqphQL Union Type, for it you should associate it with `UNION` type
 
