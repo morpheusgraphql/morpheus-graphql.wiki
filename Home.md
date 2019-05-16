@@ -1,1 +1,1 @@
-Welcome to the morpheus-graphql wiki!
+documentation in this wiki is for next release: version 0.1.0
