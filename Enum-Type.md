@@ -1,7 +1,7 @@
 ### Enums
 
-You can use Union Types as Enums, but they're not allowed to have any parameters.
-Wrap them with `EnumOf` inside your `GQLType` definition.
+You can use Union Types as Enums, but they're not allowed to have any parameters. 
+you should just associate it with `ENUM` type
 
 ```haskell
 
